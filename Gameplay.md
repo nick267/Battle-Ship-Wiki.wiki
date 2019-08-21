@@ -1,1 +1,6 @@
-Battle Ship Gameplay Guide
+# Battle Ship Gameplay Guide
+
+## Objective of the Game
+Destroy your opponent's fleet of ships
+
+## 
