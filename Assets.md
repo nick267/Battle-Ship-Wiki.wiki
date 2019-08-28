@@ -4,7 +4,7 @@ images and audio files are needed
 # What are assets?
 * In game like battleship assets refer to images and music file being used in the game. 
 * It also contains some graphic and animations that increases functionalities and makes game more interactive and real
-# images
+# **Images**
 * ## Ships
 * * * Submarine
 * * * Cruiser
