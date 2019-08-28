@@ -7,8 +7,8 @@
 * Quit
 ## In-Game
 * 2 sections
-  * 1 for placing ships
-*1 for shooting at your enemy's ships
+     * 1 for placing ships                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   
+     * 1 for shooting at your enemy's ships
 * The player will take turns with either the AI or another player.
 * The first player to destroy all of the enemy's battleships wins!
 ## Options
