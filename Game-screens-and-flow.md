@@ -1,5 +1,4 @@
-The game which we will use as an example is called an battleship game.So we will capture some pictures and appropriate details for our game design document. As i was nominated to do Game screens and flow, i need to Show the basic screens of the game and how a player can get between each
-
+### General game flow overview: The game starts up with a splash screen, and then it lands the user into the main menu. From the main menu, the user can select from several different options
 # Introduction Clip/Splash Screen
 ## Main Menu
 * 1 Player
@@ -10,7 +9,6 @@ The game which we will use as an example is called an battleship game.So we will
 * 2 sections
   * 1 for placing ships
   *1 for shooting at your enemy's ships
-[The following image shows the game board with in-game interface controls, score, and the ability to quit to menu/see option. ](https://commons.wikimedia.org/wiki/File:Battleship_game_board.svg)
 * The player will take turns with either the AI or another player.
 * The first player to destroy all of the enemy's battleships wins!
 ## Options
@@ -19,4 +17,5 @@ The game which we will use as an example is called an battleship game.So we will
 * Quit
 ## High Scores
 * Most ships destroyed in the least amount of turns
+From the view high scores screen, the user can scroll through the credits, or quit back to the main menu.
 ## Closing credit
