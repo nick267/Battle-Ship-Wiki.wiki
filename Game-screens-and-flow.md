@@ -11,7 +11,6 @@
      * 1 for shooting at your enemy's ships
 * The player will take turns with either the AI or another player.
 * The first player to destroy all of the enemy's battleships wins!
-(https://commons.wikimedia.org/wiki/File:Battleship_game_board.svg)
 ## Options
 * Resume
 * Save
