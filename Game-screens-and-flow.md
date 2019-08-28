@@ -8,6 +8,7 @@
 ## In-Game
 * 2 sections
   * 1 for placing ships
+
   *1 for shooting at your enemy's ships
 * The player will take turns with either the AI or another player.
 * The first player to destroy all of the enemy's battleships wins!
@@ -16,6 +17,6 @@
 * Save
 * Quit
 ## High Scores
-* Most ships destroyed in the least amount of turns
+* Most ships destroyed in the least amount of turns.
 From the view high scores screen, the user can scroll through the credits, or quit back to the main menu.
 ## Closing credit
