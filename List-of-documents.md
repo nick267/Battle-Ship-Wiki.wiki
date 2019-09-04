@@ -34,3 +34,26 @@ Folder layout
 * o	Contributors.txt
 * o	Run.sh
 * 	This allows the game to be tun via the command line
+
+-----
+Bin 
+•	Has all the backup information stored
+		Debug
+•	Stores the resources for the entire Game.
+.dll files
+•	These are the files which contain the code and information which can be used by the user more than once at the same time.
+•	The advantage of this files is, we can divide them into separate file components
+•	The updating of this files is easier to apply without affecting the other components 
+.pdp
+•	These files are basically like pdf related
+•	They cannot be supported by the Adobe Document files but can be supported by the files like Adobe Photoshop
+•	These files have similar data like texts, Images and forms
+Tmp
+•	It is an empty folder
+•	It stores the temporary data in the game application
+Clean – shell script
+•	Helps to create a automate the process 
+•	Can be considered that runs with some iterations and for , if loops
+README.md
+•	Here, md means MarkDown
+•	Used to generate the summary of the HTML files that is displayed at the bottom of the project.
