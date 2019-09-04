@@ -1,6 +1,6 @@
 Folder layout
 
-•	* Battleship (ROOT folder)
+* Battleship (ROOT folder)
 * o	.vs
 * o	Resources
 * 	Animations
