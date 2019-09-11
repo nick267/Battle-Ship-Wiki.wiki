@@ -1,4 +1,4 @@
-# Different modules specified in the design document are coded in the Coding phase according to the module specification. The main goal of the coding phase is to code from the design document prepared after the design phase through a high-level language and then to unit test this code.
+##  Different modules specified in the design document are coded in the Coding phase according to the module specification. The main goal of the coding phase is to code from the design document prepared after the design phase through a high-level language and then to unit test this code.
 ### Coding standard helps in code reuse and helps to detect error easily. Some of the coding standard which we use for the project are:
 ## 1.limited use of global
 This rule will tell which type of data can be declared as a global and the data that can’t 
