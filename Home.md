@@ -2,7 +2,7 @@
 
 Welcome to Group Five's Battle-Ship-Wiki
 
-Table of Contents
+## Table of Contents
 * [Team Details](https://github.com/nick267/Battle-Ship-Wiki/wiki/Team-and-Title-Details)
 * [Coding Standard](https://github.com/nick267/Battle-Ship-Wiki/wiki/Coding-standands)
 * [Overview of Gameplay](https://github.com/nick267/Battle-Ship-Wiki/wiki/Gameplay)
@@ -12,4 +12,44 @@ Table of Contents
 * [List of Documents](https://github.com/nick267/Battle-Ship-Wiki/wiki/List-of-documents)
 * [Team Ideas](https://github.com/nick267/Battle-Ship-Wiki/wiki/Team-Ideas-(Features-and-Bug-Fixes))
 * [Bugs](https://github.com/nick267/Battle-Ship-Wiki/wiki/Bugs-and-Issues)
+
+### Header 1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+header has linked us her [here](#header-1)
 
