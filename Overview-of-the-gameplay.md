@@ -1,4 +1,0 @@
-Battleships is a strategy based game that is played between 2 players or a player and a computer.
-The board is a grid that is comprised of 100 squares with 1-10 going down the left side of the board and A-J across the top of the board. The players will then place 5 different ships comprising of Carrier (5 spaces), Battleship (4 spaces), Cruiser (3 spaces), Submarine (3 spaces) and the Destroyer (2 spaces).
-Once all the ships have been placed the players will take it in turns on guessing there the opposing players ships are. If a player hits the ship they will place a little red marker on the spot they guessed and that opposing player will place a red marker on their ship that was hit. IF the player missed all the ships the player that guessed will place a white marker on the spot they guessed so they don't guess the same spit again.
-this will continue until all ships have been sunk on one side (the loser) and the other player is winner
