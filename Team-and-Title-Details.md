@@ -1,4 +1,4 @@
-<h1>Team Members</h1>
+<h3>Team Members</h3>
 <p>Carlo Sinay 100594804 </p>
 <p>Munna Deb 102004143</p>
 <p>Narasimha Chuppala 102008941</p>
