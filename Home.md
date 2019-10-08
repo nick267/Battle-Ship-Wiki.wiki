@@ -247,7 +247,7 @@ README.md
 * Ship rotation buttons don't work by mouse click (have to press Right or Up keys)
 * No in-game tutorial
  
-#Bugs
+# Bugs
 ### List of current bugs
 
 * Buttons to move/rotate ship and to play in the setup menu are not synchronised with the mouse pointer position
