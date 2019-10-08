@@ -3,7 +3,7 @@
 Welcome to Group Five's Battle-Ship-Wiki
 
 ## Table of Contents
-* Team Details [here](#Team-Details)
+* [Team Details](#Team-Details)
 * [Coding Standard](https://github.com/nick267/Battle-Ship-Wiki/wiki/Coding-standands)
 * [Overview of Gameplay](https://github.com/nick267/Battle-Ship-Wiki/wiki/Gameplay)
 * [Game Screens](https://github.com/nick267/Battle-Ship-Wiki/wiki/Game-screens-and-flow)
